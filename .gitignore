@@ -1,8 +1,9 @@
-# 本地备份、论文和未经整理的实验原始数据
+# 本地备份、原文与未整理的采集记录
 /.local/
-/references/originals/
-/卡尔曼滤波与远程驯服/参考原文/
-/data/raw/
+/references/originals/*
+!/references/originals/README.md
+/data/raw/*
+!/data/raw/README.md
 /data/private/
 /reports/scratch/
 /records/private/

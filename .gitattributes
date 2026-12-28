@@ -2,6 +2,7 @@
 .gitignore text eol=lf
 .gitattributes text eol=lf
 reports/*.csv text eol=lf
+references/*.csv text eol=lf
 *.md text eol=lf
 *.m text eol=lf
 *.js text eol=lf
