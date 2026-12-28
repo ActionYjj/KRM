@@ -1,0 +1,12 @@
+* text=auto
+.gitignore text eol=lf
+.gitattributes text eol=lf
+reports/*.csv text eol=lf
+*.md text eol=lf
+*.m text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.png binary
+*.pdf binary
+# 保留采集文件的原始换行，以便逐字节校验
+data/samples/*.csv -text whitespace=cr-at-eol

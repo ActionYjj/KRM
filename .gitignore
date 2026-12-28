@@ -1,0 +1,34 @@
+# 本地备份、论文和未经整理的实验原始数据
+/.local/
+/references/originals/
+/卡尔曼滤波与远程驯服/参考原文/
+/data/raw/
+/data/private/
+/reports/scratch/
+/records/private/
+*.pdf
+
+# MATLAB 临时产物
+*.asv
+*.m~
+*.mat
+*.fig
+*.mex*
+*.slxc
+slprj/
+codegen/
+*.autosave
+*.mlappinstall
+
+# 编辑器、系统和凭据
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
